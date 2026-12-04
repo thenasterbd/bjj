@@ -1,0 +1,1 @@
+Coloca aquí las canciones MP3 y súbelas a la rama main del repositorio thenasterbd/artesuaveSC. La aplicación consulta esta carpeta automáticamente al abrirse.
